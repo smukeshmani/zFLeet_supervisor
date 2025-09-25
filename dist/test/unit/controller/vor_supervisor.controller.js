@@ -1,0 +1,1 @@
+sap.ui.define(["vor/zvor_supervisor/controller/vor_supervisor.controller"],function(o){"use strict";QUnit.module("vor_supervisor Controller");QUnit.test("I should test the vor_supervisor controller",function(r){var e=new o;e.onInit();r.ok(e)})});
