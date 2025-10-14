@@ -3,15 +3,18 @@
   "version": "0.0.1",
   "description": "",
   "devDependencies": {
+    "@sap-ux/ui5-middleware-fe-mockserver": "^2.3.11",
     "@sap/ui5-builder-webide-extension": "1.0.x",
-    "@ui5/cli": "1.13.0"
+    "@ui5/cli": "^4.0.30"
   },
   "scripts": {
-    "build": "ui5 build --clean-dest --include-task=generateManifestBundle generateCachebusterInfo"
+    "build": "ui5 build --clean-dest --include-task=generateManifestBundle generateCachebusterInfo",
+    "start-mock": "fiori run --config ./ui5-mock.yaml --open \"/\""
   },
   "ui5": {
     "dependencies": [
-      "@sap/ui5-builder-webide-extension"
+      "@sap/ui5-builder-webide-extension",
+      "@sap-ux/ui5-middleware-fe-mockserver"
     ]
   },
   "private": "true"

@@ -18,7 +18,8 @@
                 "uri": "/sap/opu/odata/sap/ZTM_FLEET_VOR_SRV/",
                 "type": "OData",
                 "settings": {
-                    "localUri": "localService/metadata.xml"
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
                 }
             }
         }
@@ -63,18 +64,14 @@
             "i18n": {
                 "type": "sap.ui.model.resource.ResourceModel",
                 "settings": {
-                    "bundleName": "vor.zvor_supervisor.i18n.i18n"
+                    "bundleName": "ZGBC_FLEET.ZGBC_FLEET.i18n.i18n_en_GB"
                 }
             },
             "": {
                 "type": "sap.ui.model.odata.v2.ODataModel",
-                "settings": {
-                    "defaultOperationMode": "Server",
-                    "defaultBindingMode": "OneWay",
-                    "defaultCountMode": "Request"
-                },
                 "dataSource": "ZTM_FLEET_VOR_SRV",
-                "preload": true
+                "preload": true,
+                "settings": {}
             }
         },
         "resources": {
@@ -89,7 +86,7 @@
                 "routerClass": "sap.m.routing.Router",
                 "viewType": "XML",
                 "async": true,
-                "viewPath": "vor.zvor_supervisor.view",
+                "Path": "vor.zvor_supervisor.view",
                 "controlAggregation": "pages",
                 "controlId": "app",
                 "clearControlAggregation": false
@@ -104,18 +101,22 @@
                 }
             ],
             "targets": {
-                "Targetvor_supervisor": {
+                "TargetView1": {
                     "viewType": "XML",
                     "transition": "slide",
                     "clearControlAggregation": false,
-                    "viewId": "vor_supervisor",
-                    "viewName": "vor_supervisor"
+                    "Id": "View1",
+                    "name": "View1"
                 }
             }
         }
     },
     "sap.platform.abap": {
-        "uri": "/sap/bc/ui5_ui5/sap/zvor_supervisor/webapp",
+        "uri": "/sap/bc/ui5_ui5/sap/zfleet1",
+        "_version": "1.1.0"
+    },
+    "sap.platform.hcp": {
+        "uri": "",
         "_version": "1.1.0"
     }
 }
