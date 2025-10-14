@@ -112,7 +112,7 @@
         }
     },
     "sap.platform.abap": {
-        "uri": "/sap/bc/ui5_ui5/sap/zfleet1",
+        "uri": "/sap/bc/ui5_ui5/sap/vor.zvor_supervisor",
         "_version": "1.1.0"
     },
     "sap.platform.hcp": {

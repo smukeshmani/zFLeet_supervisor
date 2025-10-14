@@ -13,9 +13,12 @@
   },
   "ui5": {
     "dependencies": [
-      "@sap/ui5-builder-webide-extension",
-      "@sap-ux/ui5-middleware-fe-mockserver"
+      "@sap/ui5-builder-webide-extension"
     ]
   },
-  "private": "true"
+  "private": "true",
+  "dependencies": {
+    "@sap/approuter": "^20.8.2",
+    "@sap/html5-repo-mock": "^2.2.1"
+  }
 }
