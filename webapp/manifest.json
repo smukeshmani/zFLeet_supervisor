@@ -11,15 +11,15 @@
         "description": "{{appDescription}}",
         "sourceTemplate": {
             "id": "servicecatalog.connectivityComponentForManifest",
-            "version": "0.0.0"
+            "version": "0.0.0",
+            "toolsId": "c5ec6c2b-57e1-4afb-acf6-027b0b3fd8c8"
         },
         "dataSources": {
             "ZTM_FLEET_VOR_SRV": {
                 "uri": "/sap/opu/odata/sap/ZTM_FLEET_VOR_SRV/",
                 "type": "OData",
                 "settings": {
-                    "localUri": "localService/metadata.xml",
-                    "odataVersion": "2.0"
+                    "localUri": "localService/metadata.xml"
                 }
             }
         }
@@ -64,14 +64,18 @@
             "i18n": {
                 "type": "sap.ui.model.resource.ResourceModel",
                 "settings": {
-                    "bundleName": "ZGBC_FLEET.ZGBC_FLEET.i18n.i18n_en_GB"
+                    "bundleName": "vor.zvor_supervisor.i18n.i18n"
                 }
             },
             "": {
                 "type": "sap.ui.model.odata.v2.ODataModel",
+                "settings": {
+                    "defaultOperationMode": "Server",
+                    "defaultBindingMode": "OneWay",
+                    "defaultCountMode": "Request"
+                },
                 "dataSource": "ZTM_FLEET_VOR_SRV",
-                "preload": true,
-                "settings": {}
+                "preload": true
             }
         },
         "resources": {
@@ -86,7 +90,7 @@
                 "routerClass": "sap.m.routing.Router",
                 "viewType": "XML",
                 "async": true,
-                "Path": "vor.zvor_supervisor.view",
+                "viewPath": "vor.zvor_supervisor.view",
                 "controlAggregation": "pages",
                 "controlId": "app",
                 "clearControlAggregation": false
@@ -101,22 +105,18 @@
                 }
             ],
             "targets": {
-                "TargetView1": {
+                "Targetvor_supervisor": {
                     "viewType": "XML",
                     "transition": "slide",
                     "clearControlAggregation": false,
-                    "Id": "View1",
-                    "name": "View1"
+                    "viewId": "vor_supervisor",
+                    "viewName": "vor_supervisor"
                 }
             }
         }
     },
     "sap.platform.abap": {
-        "uri": "/sap/bc/ui5_ui5/sap/vor.zvor_supervisor",
-        "_version": "1.1.0"
-    },
-    "sap.platform.hcp": {
-        "uri": "",
+        "uri": "/sap/bc/ui5_ui5/sap/zvor_supervisor/webapp",
         "_version": "1.1.0"
     }
 }

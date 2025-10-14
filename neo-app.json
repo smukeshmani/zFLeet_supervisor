@@ -45,10 +45,10 @@
       "path": "/sap/opu/odata",
       "target": {
         "type": "destination",
-        "name": "DEV_BRN_786",
+        "name": "S4HANADEV",
         "entryPath": "/sap/opu/odata"
       },
-      "description": "DEV_BRN_786"
+      "description": "DEVS4"
     }
   ],
   "sendWelcomeFileRedirect": true

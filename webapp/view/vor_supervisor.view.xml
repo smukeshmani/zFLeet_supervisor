@@ -48,7 +48,9 @@
 									<Input id="idLat" value="{/latitude}"/>
 									<Label text="Longitude"/>
 									<Input id="idLong" value="{/longitude}"/>
-									<Label text="Problem Type"/>
+										<Label id="Truck" visible="false" text="New Truck code "/>
+										<Input id="TruckNum"  visible="false" type="Number"/>
+									<!--<Label text="Problem Type"/>-->
 									<!--<ComboBox id="CB" items="{ path: '/vorIssueSet', sorter: { path: 'Ztype' } }" selectionChange="onChange">-->
 									<!--<core:ListItem key="{Ztype}" text="{ZtypeDescr}"/>-->
 									<!--</ComboBox>-->
