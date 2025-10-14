@@ -1,7 +1,7 @@
 {
   "name": "vor.zvor_supervisor",
   "version": "0.0.1",
-  "description": "",
+  "description": "", 
   "devDependencies": {
     "@sap/ui5-builder-webide-extension": "1.0.x",
     "@ui5/cli": "^3.0.0",

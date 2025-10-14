@@ -8,7 +8,7 @@ sap.ui.define([
 	return UIComponent.extend("vor.zvor_supervisor.Component", {
 
 		metadata: {
-			manifest: "json"
+			manifest: "json" 
 		},
 
 		/**
